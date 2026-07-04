@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Calculator</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <h1>
+        <i class="fa-solid fa-calculator"></i>
+        Advanced Calculator
+    </h1>
+
+    <button id="theme-btn">
+        <i class="fa-solid fa-moon"></i>
+    </button>
+
+</header>
+
+<!-- ================= MAIN ================= -->
+
+<main>
+
+<div class="calculator">
+
+<!-- Display -->
+
+<div class="display-box">
+
+<input
+type="text"
+id="display"
+placeholder="0"
+readonly>
+
+<div id="preview-result"></div>
+
+</div>
+
+<!-- Memory Buttons -->
+
+<div class="memory">
+
+<button onclick="memoryClear()">MC</button>
+
+<button onclick="memoryRecall()">MR</button>
+
+<button onclick="memoryAdd()">M+</button>
+
+<button onclick="memorySubtract()">M-</button>
+
+</div>
+
+<!-- Scientific Buttons -->
+
+<div class="scientific">
+
+<button onclick="squareRoot()">√</button>
+
+<button onclick="square()">x²</button>
+
+<button onclick="cube()">x³</button>
+
+<button onclick="percentage()">%</button>
+
+</div>
+
+<!-- Calculator Buttons -->
+
+<div class="buttons">
+
+<button class="operator" onclick="clearDisplay()">AC</button>
+
+<button class="operator" onclick="deleteLast()">DEL</button>
+
+<button class="operator" onclick="appendValue('(')">(</button>
+
+<button class="operator" onclick="appendValue(')')">)</button>
+
+<button class="number" onclick="appendValue('7')">7</button>
+
+<button class="number" onclick="appendValue('8')">8</button>
+
+<button class="number" onclick="appendValue('9')">9</button>
+
+<button class="operator" onclick="appendValue('/')">
+÷
+</button>
+
+<button class="number" onclick="appendValue('4')">4</button>
+
+<button class="number" onclick="appendValue('5')">5</button>
+
+<button class="number" onclick="appendValue('6')">6</button>
+
+<button class="operator" onclick="appendValue('*')">
+×
+</button>
+
+<button class="number" onclick="appendValue('1')">1</button>
+
+<button class="number" onclick="appendValue('2')">2</button>
+
+<button class="number" onclick="appendValue('3')">3</button>
+
+<button class="operator" onclick="appendValue('-')">
+−
+</button>
+
+<button class="number zero" onclick="appendValue('0')">
+0
+</button>
+
+<button class="number" onclick="appendValue('.')">
+.
+</button>
+
+<button class="operator" onclick="appendValue('+')">
++
+</button>
+
+<button class="equal" onclick="calculate()">
+=
+</button>
+
+</div>
+
+<!-- Extra Buttons -->
+
+<div class="extras">
+
+<button onclick="copyResult()">
+<i class="fa-solid fa-copy"></i>
+Copy
+</button>
+
+<button onclick="clearHistory()">
+<i class="fa-solid fa-trash"></i>
+History
+</button>
+
+</div>
+
+</div>
+
+<!-- History -->
+
+<div class="history-panel">
+
+<h2>
+
+<i class="fa-solid fa-clock-rotate-left"></i>
+
+Calculation History
+
+</h2>
+
+<ul id="history-list">
+
+<li>No calculations yet.</li>
+
+</ul>
+
+</div>
+
+</main>
+
+<!-- Footer -->
+
+<footer>
+
+<p>
+
+Designed & Developed by <strong>Anshita Chauhan</strong>
+
+</p>
+
+<p>
+
+HTML • CSS • JavaScript
+
+</p>
+
+</footer>
+
+<!-- JavaScript -->
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,392 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+    color:white;
+    display:flex;
+    flex-direction:column;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 40px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+}
+
+header h1{
+    font-size:28px;
+    font-weight:600;
+}
+
+#theme-btn{
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:18px;
+    background:white;
+    color:black;
+    transition:.3s;
+}
+
+#theme-btn:hover{
+    transform:rotate(20deg);
+}
+
+/* =========================
+   MAIN SECTION
+========================= */
+
+main{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:30px;
+    padding:40px;
+    flex-wrap:wrap;
+}
+
+/* =========================
+   CALCULATOR
+========================= */
+
+.calculator{
+    width:420px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+/* =========================
+   DISPLAY
+========================= */
+
+.display-box{
+    margin-bottom:20px;
+}
+
+#display{
+    width:100%;
+    height:80px;
+    border:none;
+    border-radius:15px;
+    padding:15px;
+    text-align:right;
+    font-size:34px;
+    background:#111827;
+    color:white;
+    outline:none;
+}
+
+#preview-result{
+    text-align:right;
+    margin-top:8px;
+    color:#cbd5e1;
+    font-size:16px;
+}
+
+/* =========================
+   MEMORY BUTTONS
+========================= */
+
+.memory{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.memory button{
+    height:45px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+    background:#4f46e5;
+    color:white;
+    transition:.3s;
+}
+
+.memory button:hover{
+    transform:translateY(-2px);
+}
+
+/* =========================
+   SCIENTIFIC BUTTONS
+========================= */
+
+.scientific{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    margin-bottom:15px;
+}
+
+.scientific button{
+    height:50px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:#0891b2;
+    color:white;
+    font-size:18px;
+    transition:.3s;
+}
+
+.scientific button:hover{
+    transform:scale(1.05);
+}
+
+/* =========================
+   CALCULATOR BUTTONS
+========================= */
+
+.buttons{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:12px;
+}
+
+.buttons button{
+    height:65px;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+    font-size:22px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.number{
+    background:#1f2937;
+    color:white;
+}
+
+.number:hover{
+    background:#374151;
+}
+
+.operator{
+    background:#f59e0b;
+    color:white;
+}
+
+.operator:hover{
+    background:#fbbf24;
+}
+
+.equal{
+    background:#16a34a;
+    color:white;
+}
+
+.equal:hover{
+    background:#22c55e;
+}
+
+.zero{
+    grid-column:span 2;
+}
+
+/* =========================
+   EXTRA BUTTONS
+========================= */
+
+.extras{
+    margin-top:20px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+}
+
+.extras button{
+    height:50px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-size:15px;
+    background:#6366f1;
+    color:white;
+    transition:.3s;
+}
+
+.extras button:hover{
+    transform:translateY(-2px);
+}
+
+/* =========================
+   HISTORY PANEL
+========================= */
+
+.history-panel{
+    width:350px;
+    min-height:500px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border-radius:25px;
+    padding:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+.history-panel h2{
+    margin-bottom:20px;
+    text-align:center;
+}
+
+#history-list{
+    list-style:none;
+}
+
+#history-list li{
+    padding:12px;
+    margin-bottom:10px;
+    border-radius:10px;
+    background:rgba(255,255,255,.1);
+    word-wrap:break-word;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:rgba(255,255,255,0.08);
+}
+
+footer p{
+    margin:5px 0;
+}
+
+/* =========================
+   DARK MODE
+========================= */
+
+.dark-mode{
+    background:linear-gradient(
+        135deg,
+        #020617,
+        #0f172a,
+        #1e293b
+    );
+}
+
+.dark-mode .calculator,
+.dark-mode .history-panel{
+    background:rgba(0,0,0,0.35);
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+.calculator{
+    animation:slideUp 1s ease;
+}
+
+.history-panel{
+    animation:slideUp 1.2s ease;
+}
+
+@keyframes slideUp{
+
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+@keyframes glow{
+
+    0%{
+        box-shadow:0 0 5px #38bdf8;
+    }
+
+    50%{
+        box-shadow:0 0 25px #38bdf8;
+    }
+
+    100%{
+        box-shadow:0 0 5px #38bdf8;
+    }
+
+}
+
+.equal{
+    animation:glow 3s infinite;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media(max-width:1000px){
+
+    main{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .history-panel{
+        width:420px;
+    }
+
+}
+
+@media(max-width:600px){
+
+    header{
+        padding:15px;
+    }
+
+    header h1{
+        font-size:20px;
+    }
+
+    .calculator{
+        width:100%;
+    }
+
+    .history-panel{
+        width:100%;
+    }
+
+    .buttons button{
+        height:60px;
+        font-size:20px;
+    }
+
+    #display{
+        height:70px;
+        font-size:28px;
+    }
+
+}
